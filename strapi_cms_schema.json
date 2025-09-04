@@ -1,0 +1,52 @@
+{
+    "contentTypes": {
+        "article": {
+            "fields": {
+                "title": "string",
+                "slug": "string",
+                "content": "richtext",
+                "featured_image": "media",
+                "video": "media",
+                "audio": "media",
+                "infographics": "media",
+                "seo_title": "string",
+                "seo_description": "text",
+                "seo_keywords": "string",
+                "schema_markup": "json",
+                "publish_date": "datetime",
+                "tags": "string",
+                "category": "relation (many-to-one with category)",
+                "author": "relation (many-to-one with author)"
+            }
+        },
+        "category": {
+            "fields": {
+                "name": "string",
+                "slug": "string",
+                "description": "text"
+            }
+        },
+        "author": {
+            "fields": {
+                "name": "string",
+                "bio": "text",
+                "profile_picture": "media",
+                "social_links": "json"
+            }
+        },
+        "opinion": {
+            "fields": {
+                "title": "string",
+                "slug": "string",
+                "content": "richtext",
+                "featured_image": "media",
+                "author": "relation (many-to-one with author)",
+                "publish_date": "datetime",
+                "tags": "string",
+                "seo_title": "string",
+                "seo_description": "text",
+                "seo_keywords": "string"
+            }
+        }
+    }
+}
